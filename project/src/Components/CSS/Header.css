@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+
+.header-outer {
+    height: 70px;
+    width: 100%;
+    background-color: rgb(187, 116, 116);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.header-logo img {
+    height: 50px;
+
+}
+
+.header-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.header-menu ul li {
+    text-decoration: none;
+
+}

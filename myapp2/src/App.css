@@ -1,0 +1,25 @@
+.outer {
+    height: 200px;
+    width: 400px;
+    border: 1px solid;
+    background-color: black;
+    margin: 100px auto;
+
+}
+
+.count {
+    height: 200px;
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button {
+    height: 50px;
+    width: 200px;
+}
+
+
+
