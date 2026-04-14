@@ -10,7 +10,7 @@ const CallBack = () => {
   return (
     <>
     
-    <h1>{count}</h1>
+    <h2>{count}</h2>
      <button onClick={() => setCount(count+1)}>+</button>
      <Child ved={handleClick} count = {count} />
     

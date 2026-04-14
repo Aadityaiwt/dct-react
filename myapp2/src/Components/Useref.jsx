@@ -2,7 +2,7 @@ import React, { useRef, useState } from 'react'
 
 const Useref = () => {
 
-    const Useref = useRef()
+    const inputRef = useRef()
 
     const handleClick = () => {
 
@@ -13,7 +13,7 @@ const Useref = () => {
   return (
     <>
 
-    <input type="text" ref={Useref}/> <br /> <br />
+    <input type="text" ref={inputRef}/> <br /> <br />
     <button onClick={handleClick}>Focus</button>
 
     </>

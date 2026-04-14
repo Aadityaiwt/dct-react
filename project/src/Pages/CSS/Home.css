@@ -1,0 +1,107 @@
+.hero-outer {
+    background-color: rgb(15, 15, 118);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.hero-text {
+    width: 48%;
+    padding: 30px;
+    color: white;
+    font-weight: bold;
+}
+
+.hero-text>span {
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+    color: White;
+}
+
+.hero-image-outer {
+    width: 52%;
+    position: relative;
+}
+
+.back-side {
+    height: 450px;
+    width: 800px;
+    background-color: rgb(36, 87, 164);
+    border-radius: 400px 0px 0px 400px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    top: 0px;
+}
+
+.circle-div {
+    height: 350px;
+    width: 350px;
+    border-radius: 50%;
+    background-color: rgb(15, 15, 118);
+    margin-left: 30px;
+
+}
+
+.hero-image {
+    position: absolute;
+}
+
+.counter-img {
+    height: 160px;
+    width: 160px;
+    position: absolute;
+    z-index: 1;
+    border-radius: 50%;
+    top: -70px;
+}
+
+.counter-img img {
+    height: 100%;
+}
+
+.btn-outer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* About Section */
+
+.about-section-outer {
+    display: flex;
+    padding: 40px  0px;
+}
+
+.about-section-text {
+    padding: 20px;
+}
+
+.about-section-head {
+    color: red !important;
+    font-weight: 600;
+    font-size: 19px;
+}
+
+.about-section-text>h1 {
+    color: rgb(33, 33, 33);
+}
+
+.about-section-text>p {
+    line-height: 25px;
+    color: rgb(52, 52, 52);
+}
+
+.p-tic {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tic {
+    color: rgb(72, 255, 0);
+    margin-top: 5px;
+}

@@ -16,14 +16,13 @@ const CounterApp = () => {
     let [name, setName] = useState("Aditya")
     
     // useEffect(function, dependencyArray)
-    
     useEffect(()=> {
         setName("Ved")
     },[])
 
   return (
     <>
-    <h1>Hello {name}</h1>
+    <h2>Hello {name}</h2>
     <div className="outer">
         <div className="count">Count : {a}</div>
         <div className="btns">
